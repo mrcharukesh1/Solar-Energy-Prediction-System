@@ -1,0 +1,7 @@
+{
+  "India": {"solar_scale": 1.0, "price_factor": 1.0},
+  "USA": {"solar_scale": 0.9, "price_factor": 1.2},
+  "Germany": {"solar_scale": 0.7, "price_factor": 1.3},
+  "Australia": {"solar_scale": 1.2, "price_factor": 1.1},
+  "UAE": {"solar_scale": 1.3, "price_factor": 1.2}
+}
